@@ -1,0 +1,14 @@
+D:\CAPSTONE\AuroraMed\MyDesktopApp\bin\Debug\net9.0-windows\MyDesktopApp.exe
+D:\CAPSTONE\AuroraMed\MyDesktopApp\bin\Debug\net9.0-windows\MyDesktopApp.deps.json
+D:\CAPSTONE\AuroraMed\MyDesktopApp\bin\Debug\net9.0-windows\MyDesktopApp.runtimeconfig.json
+D:\CAPSTONE\AuroraMed\MyDesktopApp\bin\Debug\net9.0-windows\MyDesktopApp.dll
+D:\CAPSTONE\AuroraMed\MyDesktopApp\bin\Debug\net9.0-windows\MyDesktopApp.pdb
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\MyDesktopApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\MyDesktopApp.AssemblyInfoInputs.cache
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\MyDesktopApp.AssemblyInfo.cs
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\MyDesktopApp.csproj.CoreCompileInputs.cache
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\MyDesktopApp.dll
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\refint\MyDesktopApp.dll
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\MyDesktopApp.pdb
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\MyDesktopApp.genruntimeconfig.cache
+D:\CAPSTONE\AuroraMed\MyDesktopApp\obj\Debug\net9.0-windows\ref\MyDesktopApp.dll
